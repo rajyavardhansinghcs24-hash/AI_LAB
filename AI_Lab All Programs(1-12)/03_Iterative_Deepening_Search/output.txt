@@ -1,0 +1,42 @@
+Iterative Deepening Search (IDS)
+1. Enter a custom graph
+2. Run all lab test cases
+Enter choice: 2
+
+Test Case 1
+Graph: {'A': ['B', 'C'], 'B': [], 'C': []}
+Start: A | Goal: B | Maximum depth: 3
+Goal found!
+Solution path: A -> B
+Depth: 1
+PASS
+
+Test Case 2
+Graph: {'A': ['B', 'C'], 'B': ['D', 'E'], 'C': ['F', 'G'], 'D': [], 'E': [], 'F': [], 'G': []}
+Start: A | Goal: G | Maximum depth: 3
+Goal found!
+Solution path: A -> C -> G
+Depth: 2
+PASS
+
+Test Case 3
+Graph: {'A': ['B', 'C'], 'B': ['D'], 'C': ['E'], 'D': [], 'E': []}
+Start: A | Goal: Z | Maximum depth: 2
+Goal not found within maximum depth 2
+PASS
+
+Test Case 4
+Graph: {'A': ['B', 'C'], 'B': ['D', 'E'], 'C': ['F', 'G'], 'D': [], 'E': [], 'F': [], 'G': []}
+Start: A | Goal: G | Maximum depth: 2
+Goal found!
+Solution path: A -> C -> G
+Depth: 2
+PASS
+
+Test Case 5
+Graph: {'A': ['B', 'C'], 'B': ['D'], 'C': ['E'], 'D': [], 'E': []}
+Start: A | Goal: Z | Maximum depth: 2
+Goal not found within maximum depth 2
+PASS
+
+5/5 test cases passed.

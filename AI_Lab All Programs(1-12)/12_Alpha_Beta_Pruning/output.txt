@@ -1,0 +1,123 @@
+Alpha-Beta Pruning Algorithm
+1. Enter a custom game tree
+2. Run all test cases
+Enter choice: 2
+
+Test Case 1: Normal game tree
+Game tree: [[3, 5], [6, 9]]
+Root player: MAX
+Optimal value: 6
+Minimax value: 6
+Leaves evaluated by Minimax: 4
+Leaves evaluated by Alpha-Beta: 4
+Leaves pruned: 0
+Alpha cutoffs (at MIN nodes): 0
+Beta cutoffs (at MAX nodes): 0
+Expected optimal value: 6
+Result: PASS
+
+Test Case 2: Alpha cutoff at MIN node
+Game tree: [[5, 6], [2, 9]]
+Root player: MAX
+Optimal value: 5
+Minimax value: 5
+Leaves evaluated by Minimax: 4
+Leaves evaluated by Alpha-Beta: 3
+Leaves pruned: 1
+Alpha cutoffs (at MIN nodes): 1
+Beta cutoffs (at MAX nodes): 0
+Expected optimal value: 5
+Result: PASS
+
+Test Case 3: Beta cutoff at MAX node
+Game tree: [[2, 3], [5, 9]]
+Root player: MIN
+Optimal value: 3
+Minimax value: 3
+Leaves evaluated by Minimax: 4
+Leaves evaluated by Alpha-Beta: 3
+Leaves pruned: 1
+Alpha cutoffs (at MIN nodes): 0
+Beta cutoffs (at MAX nodes): 1
+Expected optimal value: 3
+Result: PASS
+
+Test Case 4: No pruning
+Game tree: [[1, 2], [3, 4]]
+Root player: MAX
+Optimal value: 3
+Minimax value: 3
+Leaves evaluated by Minimax: 4
+Leaves evaluated by Alpha-Beta: 4
+Leaves pruned: 0
+Alpha cutoffs (at MIN nodes): 0
+Beta cutoffs (at MAX nodes): 0
+Expected optimal value: 3
+Result: PASS
+
+Test Case 5: Negative leaf values
+Game tree: [[-5, -2], [-8, -1]]
+Root player: MAX
+Optimal value: -5
+Minimax value: -5
+Leaves evaluated by Minimax: 4
+Leaves evaluated by Alpha-Beta: 3
+Leaves pruned: 1
+Alpha cutoffs (at MIN nodes): 1
+Beta cutoffs (at MAX nodes): 0
+Expected optimal value: -5
+Result: PASS
+
+Test Case 6: Deeper binary tree
+Game tree: [[[3, 5], [6, 9]], [[1, 2], [0, -1]]]
+Root player: MAX
+Optimal value: 5
+Minimax value: 5
+Leaves evaluated by Minimax: 8
+Leaves evaluated by Alpha-Beta: 5
+Leaves pruned: 3
+Alpha cutoffs (at MIN nodes): 1
+Beta cutoffs (at MAX nodes): 1
+Expected optimal value: 5
+Result: PASS
+
+Test Case 7: Equal scores (alpha equals beta)
+Game tree: [[4, 4], [4, 4]]
+Root player: MAX
+Optimal value: 4
+Minimax value: 4
+Leaves evaluated by Minimax: 4
+Leaves evaluated by Alpha-Beta: 3
+Leaves pruned: 1
+Alpha cutoffs (at MIN nodes): 1
+Beta cutoffs (at MAX nodes): 0
+Expected optimal value: 4
+Result: PASS
+
+Test Case 8: Single terminal node
+Game tree: 7
+Root player: MAX
+Optimal value: 7
+Minimax value: 7
+Leaves evaluated by Minimax: 1
+Leaves evaluated by Alpha-Beta: 1
+Leaves pruned: 0
+Alpha cutoffs (at MIN nodes): 0
+Beta cutoffs (at MAX nodes): 0
+Expected optimal value: 7
+Result: PASS
+
+Test Case 9: Uneven tree depth
+Game tree: [2, [4, [1, 6]]]
+Root player: MAX
+Optimal value: 4
+Minimax value: 4
+Leaves evaluated by Minimax: 4
+Leaves evaluated by Alpha-Beta: 4
+Leaves pruned: 0
+Alpha cutoffs (at MIN nodes): 0
+Beta cutoffs (at MAX nodes): 0
+Expected optimal value: 4
+Result: PASS
+
+9/9 test cases passed.

@@ -1,0 +1,67 @@
+Propositional Logic Resolution
+1. Enter custom knowledge base and query
+2. Run all lab test cases
+Enter choice: 2
+
+Test Case 1: Direct fact
+KB: P
+Query: P
+Initial CNF clauses (KB + negated query):
+  P
+  ~P
+Resolve (P) with (~P) => [] (empty clause)
+PROVED
+Test: PASS
+
+Test Case 2: One implication
+KB: P -> Q, P
+Query: Q
+Initial CNF clauses (KB + negated query):
+  P
+  ~Q
+  Q OR ~P
+Resolve (P) with (Q OR ~P) => Q
+Resolve (~Q) with (Q OR ~P) => ~P
+Resolve (P) with (~P) => [] (empty clause)
+PROVED
+Test: PASS
+
+Test Case 3: Chain of implications
+KB: P -> Q, Q -> R, P
+Query: R
+Initial CNF clauses (KB + negated query):
+  P
+  ~R
+  Q OR ~P
+  R OR ~Q
+Resolve (P) with (Q OR ~P) => Q
+Resolve (~R) with (R OR ~Q) => ~Q
+Resolve (Q OR ~P) with (R OR ~Q) => R OR ~P
+Resolve (P) with (R OR ~P) => R
+Resolve (Q) with (~Q) => [] (empty clause)
+PROVED
+Test: PASS
+
+Test Case 4: Disjunctive knowledge
+KB: P OR Q, NOT P
+Query: Q
+Initial CNF clauses (KB + negated query):
+  ~P
+  ~Q
+  P OR Q
+Resolve (~P) with (P OR Q) => Q
+Resolve (~Q) with (P OR Q) => P
+Resolve (P) with (~P) => [] (empty clause)
+PROVED
+Test: PASS
+
+Test Case 5: Query not entailed
+KB: P -> Q
+Query: P
+Initial CNF clauses (KB + negated query):
+  ~P
+  Q OR ~P
+NOT PROVED
+Test: PASS
+
+5/5 test cases passed.

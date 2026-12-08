@@ -1,0 +1,48 @@
+First-Order Logic Forward Reasoning
+1. Enter custom facts, rules and query
+2. Run all lab test cases
+Enter choice: 2
+
+Test Case 1: Query derived using one rule
+Facts: Human(Socrates)
+Rules: Human(x) -> Mortal(x)
+Query: Mortal(Socrates)
+PROVED
+Derived fact: Mortal(Socrates)
+Test: PASSED
+
+Test Case 2: Query derived using two-step reasoning
+Facts: Parent(John, Mary)
+Rules: Parent(x,y) -> Ancestor(x,y)
+Query: Ancestor(John,Mary)
+PROVED
+Derived fact: Ancestor(John, Mary)
+Test: PASSED
+
+Test Case 3: Query derived using recursive rule
+Facts: Parent(John,Mary); Parent(Mary,Alice)
+Rules: Parent(x,y) -> Ancestor(x,y); Parent(x,y) AND Ancestor(y,z) -> Ancestor(x,z)
+Query: Ancestor(John,Alice)
+PROVED
+Derived fact: Ancestor(John, Mary)
+Derived fact: Ancestor(Mary, Alice)
+Derived fact: Ancestor(John, Alice)
+Test: PASSED
+
+Test Case 4: Query already present as a fact
+Facts: Student(Ravi); Enrolled(Ravi)
+Rules: Student(x) -> Person(x)
+Query: Student(Ravi)
+PROVED
+The query is already present in the initial knowledge base.
+Test: PASSED
+
+Test Case 5: Query cannot be derived
+Facts: Human(Plato)
+Rules: Human(x) -> Mortal(x)
+Query: Doctor(Plato)
+NOT PROVED
+Derived fact: Mortal(Plato)
+Test: PASSED
+
+5/5 test cases passed.

@@ -1,0 +1,66 @@
+Vacuum Cleaner Agent
+1. Enter custom room states
+2. Run all lab test cases
+Enter choice: 2
+
+Test Case 1
+Initial: Location=A, A=Dirty, B=Dirty
+SUCK: Location=A, A=Clean, B=Dirty
+RIGHT: Location=B, A=Clean, B=Dirty
+SUCK: Location=B, A=Clean, B=Clean
+NO-OP: Location=B, A=Clean, B=Clean
+Final location: B
+Final status: A = Clean , B = Clean
+Result: PASS
+
+Test Case 2
+Initial: Location=A, A=Clean, B=Dirty
+RIGHT: Location=B, A=Clean, B=Dirty
+SUCK: Location=B, A=Clean, B=Clean
+NO-OP: Location=B, A=Clean, B=Clean
+Final location: B
+Final status: A = Clean , B = Clean
+Result: PASS
+
+Test Case 3
+Initial: Location=B, A=Clean, B=Clean
+NO-OP: Location=B, A=Clean, B=Clean
+Final location: B
+Final status: A = Clean , B = Clean
+Result: PASS
+
+Test Case 4
+Initial: Location=B, A=Dirty, B=Dirty
+SUCK: Location=B, A=Dirty, B=Clean
+LEFT: Location=A, A=Dirty, B=Clean
+SUCK: Location=A, A=Clean, B=Clean
+NO-OP: Location=A, A=Clean, B=Clean
+Final location: A
+Final status: A = Clean , B = Clean
+Result: PASS
+
+Test Case 5
+Initial: Location=B, A=Dirty, B=Clean
+LEFT: Location=A, A=Dirty, B=Clean
+SUCK: Location=A, A=Clean, B=Clean
+NO-OP: Location=A, A=Clean, B=Clean
+Final location: A
+Final status: A = Clean , B = Clean
+Result: PASS
+
+Test Case 6
+Initial: Location=B, A=Clean, B=Dirty
+SUCK: Location=B, A=Clean, B=Clean
+NO-OP: Location=B, A=Clean, B=Clean
+Final location: B
+Final status: A = Clean , B = Clean
+Result: PASS
+
+Test Case 7
+Initial: Location=A, A=Clean, B=Clean
+NO-OP: Location=A, A=Clean, B=Clean
+Final location: A
+Final status: A = Clean , B = Clean
+Result: PASS
+
+7/7 test cases passed.

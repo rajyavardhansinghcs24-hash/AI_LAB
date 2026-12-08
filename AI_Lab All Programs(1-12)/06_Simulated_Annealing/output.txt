@@ -1,0 +1,32 @@
+Simulated Annealing Algorithm
+Objective: f(x) = (x - 3)^2
+1. Enter custom input
+2. Run all lab test cases
+Enter choice: 2
+
+Test Case 1: Initial state at optimum
+Best State (x): 3.000000
+Minimum Function Value: 0.00000000
+PASS
+
+Test Case 2: Initial state below optimum
+Best State (x): 2.997881
+Minimum Function Value: 0.00000449
+PASS
+
+Test Case 3: Initial state above optimum
+Best State (x): 2.993599
+Minimum Function Value: 0.00004097
+PASS
+
+Test Case 4: Low initial temperature
+Best State (x): 2.995676
+Minimum Function Value: 0.00001870
+PASS
+
+Test Case 5: Fast cooling schedule
+Best State (x): 5.895203
+Minimum Function Value: 8.38220061
+PASS
+
+5/5 test cases passed.

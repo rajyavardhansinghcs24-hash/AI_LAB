@@ -1,0 +1,36 @@
+First-Order Logic to CNF
+1. Enter a custom expression
+2. Run all lab test cases
+Enter choice: 2
+
+Test Case 1
+Input: P(x) → Q(x)
+Expected: ¬P(x) ∨ Q(x)
+CNF: ¬P(x) ∨ Q(x)
+Result: PASS
+
+Test Case 2
+Input: ¬(P(x) ∧ Q(x))
+Expected: ¬P(x) ∨ ¬Q(x)
+CNF: ¬P(x) ∨ ¬Q(x)
+Result: PASS
+
+Test Case 3
+Input: ∀x ∃y Loves(x, y)
+Expected: Loves(x, f(x))
+CNF: Loves(x, f(x))
+Result: PASS
+
+Test Case 4
+Input: ∀x (P(x) → ∃y (Q(y) ∧ R(x, y)))
+Expected: (¬P(x) ∨ Q(f(x))) ∧ (¬P(x) ∨ R(x, f(x)))
+CNF: (¬P(x) ∨ Q(f(x))) ∧ (¬P(x) ∨ R(x, f(x)))
+Result: PASS
+
+Test Case 5
+Input: P(x) ↔ Q(x)
+Expected: (¬P(x) ∨ Q(x)) ∧ (¬Q(x) ∨ P(x))
+CNF: (¬P(x) ∨ Q(x)) ∧ (¬Q(x) ∨ P(x))
+Result: PASS
+
+5/5 test cases passed.

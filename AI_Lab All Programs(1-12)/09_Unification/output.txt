@@ -1,0 +1,39 @@
+First-Order Logic Unification
+1. Enter custom expressions
+2. Run all lab test cases
+Enter choice: 2
+
+Test Case 1: Successful unification with two variables
+Expression 1: P(x, a)
+Expression 2: P(b, y)
+MGU: theta = {x / b, y / a}
+Result: Unification successful.
+Test: PASSED
+
+Test Case 2: Successful unification with predicate arguments
+Expression 1: Knows(John, x)
+Expression 2: Knows(y, Mary)
+MGU: theta = {y / John, x / Mary}
+Result: Unification successful.
+Test: PASSED
+
+Test Case 3: Successful unification with compound terms
+Expression 1: f(x, g(a))
+Expression 2: f(g(y), g(a))
+MGU: theta = {x / g(y)}
+Result: Unification successful.
+Test: PASSED
+
+Test Case 4: Inconsistent variable substitution
+Expression 1: Loves(x, x)
+Expression 2: Loves(John, Mary)
+FAILURE: Unification is not possible.
+Test: PASSED
+
+Test Case 5: Occurs check
+Expression 1: x
+Expression 2: f(x)
+FAILURE: Unification is not possible.
+Test: PASSED
+
+5/5 test cases passed.

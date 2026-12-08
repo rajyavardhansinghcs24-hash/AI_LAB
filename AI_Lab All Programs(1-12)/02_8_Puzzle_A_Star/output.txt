@@ -1,0 +1,71 @@
+8-Puzzle using A* Search
+1. Enter a custom board
+2. Run all lab test cases
+Enter choice: 2
+
+--- Test Case 1: One-Move Solution ---
+Initial State:
+1 2 3
+4 5 6
+7 _ 8
+
+Move 1: RIGHT
+1 2 3
+4 5 6
+7 8 _
+
+Goal State Reached
+Solution Cost = 1
+PASS
+
+--- Test Case 2: Two-Move Solution ---
+Initial State:
+1 2 3
+4 _ 6
+7 5 8
+
+Move 1: DOWN
+1 2 3
+4 5 6
+7 _ 8
+
+Move 2: RIGHT
+1 2 3
+4 5 6
+7 8 _
+
+Goal State Reached
+Solution Cost = 2
+PASS
+
+--- Test Case 3: More Complex Solution ---
+Initial State:
+1 2 3
+5 _ 6
+4 7 8
+
+Move 1: LEFT
+1 2 3
+_ 5 6
+4 7 8
+
+Move 2: DOWN
+1 2 3
+4 5 6
+_ 7 8
+
+Move 3: RIGHT
+1 2 3
+4 5 6
+7 _ 8
+
+Move 4: RIGHT
+1 2 3
+4 5 6
+7 8 _
+
+Goal State Reached
+Solution Cost = 4
+PASS
+
+3/3 lab test cases passed.

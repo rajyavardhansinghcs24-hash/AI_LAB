@@ -1,0 +1,64 @@
+Hill Climbing Algorithm
+1. Enter a custom graph
+2. Run all lab test cases
+Enter choice: 2
+
+Test case 1: Normal hill climbing
+Path: A -> C -> G
+Final state: G
+Evaluation value: 9
+PASS
+
+Test case 2: Initial state is best
+Path: A
+Final state: A
+Evaluation value: 10
+PASS
+
+Test case 3: Single neighbour
+Path: A -> B
+Final state: B
+Evaluation value: 8
+PASS
+
+Test case 4: Local maximum
+Path: A -> B
+Final state: B
+Evaluation value: 8
+PASS
+
+Test case 5: Plateau
+Path: A
+Final state: A
+Evaluation value: 5
+PASS
+
+Test case 6: Lower neighbours
+Path: A
+Final state: A
+Evaluation value: 9
+PASS
+
+Test case 7: Multiple neighbours
+Path: A -> C
+Final state: C
+Evaluation value: 9
+PASS
+
+Test case 8: No neighbours
+Path: A
+Final state: A
+Evaluation value: 5
+PASS
+
+Test case 9: Invalid initial state
+Invalid initial state
+PASS
+
+Test case 10: Local versus global maximum
+Path: A -> B
+Final state: B
+Evaluation value: 8
+PASS
+
+10/10 test cases passed

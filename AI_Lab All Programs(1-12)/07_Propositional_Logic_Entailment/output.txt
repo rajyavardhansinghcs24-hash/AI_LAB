@@ -1,0 +1,38 @@
+Propositional Logic Entailment
+1. Enter custom knowledge base and query
+2. Run all lab test cases
+Enter choice: 2
+
+Test Case 1
+Knowledge Base: P
+Query: P
+ENTAILED
+PASS
+
+Test Case 2
+Knowledge Base: P -> Q, P
+Query: Q
+ENTAILED
+PASS
+
+Test Case 3
+Knowledge Base: P OR Q
+Query: P
+NOT ENTAILED
+Counterexample: P = FALSE, Q = TRUE
+PASS
+
+Test Case 4
+Knowledge Base: P AND Q
+Query: Q
+ENTAILED
+PASS
+
+Test Case 5
+Knowledge Base: P -> Q
+Query: P
+NOT ENTAILED
+Counterexample: P = FALSE, Q = TRUE
+PASS
+
+5/5 test cases passed.
